@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101225">
+<meta name="description" content="داشبورد آزمایشی Nexora برای ساخت و پیوستن به اتاق‌های جلسه.">
+<title>داشبورد | Nexora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101225;--panel:#191c35;--panel2:#222641;--text:#f7f7ff;--muted:#a8acc7;--line:rgba(255,255,255,.1);--purple:#8768ff;--cyan:#42d6d0}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f7fc;--panel:#fff;--panel2:#f0f1fa;--text:#17182b;--muted:#666b86;--line:rgba(25,27,55,.12)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center}.topin{display:flex;align-items:center;justify-content:space-between}.brand{font:800 25px Arial;direction:ltr;display:flex;align-items:center;gap:10px}.mark{display:flex;gap:3px;align-items:center;transform:skew(-12deg)}.mark i{display:block;width:7px;border-radius:8px;background:linear-gradient(var(--cyan),var(--purple))}.mark i:nth-child(1){height:17px}.mark i:nth-child(2){height:28px}.mark i:nth-child(3){height:21px}.actions{display:flex;gap:10px;align-items:center}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 16px;border-radius:11px;cursor:pointer;font-weight:600}.primary{background:linear-gradient(110deg,#7657ef,#9a69ff);border:0;color:white}.muted{color:var(--muted)}.hero{padding:48px 0 28px}.eyebrow{color:var(--cyan);font-size:13px;font-weight:700}.hero h1{font-size:clamp(28px,5vw,42px);margin:8px 0}.hero p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;padding:20px 0 48px}.card{background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:25px}.card h2{font-size:20px;margin:0 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 22px}.field{display:flex;flex-direction:column;gap:8px;margin:16px 0}.field label{font-size:13px;color:var(--muted)}input{width:100%;border:1px solid var(--line);border-radius:11px;padding:13px 14px;background:var(--bg);color:var(--text);outline:none}input:focus{border-color:var(--purple)}.row{display:flex;gap:10px}.row>*{flex:1}.notice{font-size:12px;color:var(--muted);background:var(--panel2);padding:12px;border-radius:10px;margin-top:16px;line-height:1.9}.rooms{display:grid;gap:10px;margin-top:18px}.room{padding:13px;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.room strong{display:block;font-size:13px}.room small{color:var(--muted)}.empty{padding:22px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:13px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,15px);opacity:0;background:var(--text);color:var(--bg);padding:11px 16px;border-radius:10px;transition:.2s;pointer-events:none;font-size:13px;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.card{padding:20px}.hero{padding-top:35px}.row{flex-direction:column}.actions .back{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topin"><a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span>Nexora</a><div class="actions"><a class="btn back" href="index.html">صفحه اصلی</a><button class="btn" id="theme" aria-label="تغییر پوسته">☼</button></div></div></header>
+<main class="wrap">
+<section class="hero"><span class="eyebrow">فضای کاری Nexora</span><h1>به داشبوردت خوش آمدی</h1><p>یک اتاق تازه بساز یا با کد دعوت به اتاقی بپیوند.</p></section>
+<section class="grid">
+<article class="card"><h2>＋ ساخت اتاق جدید</h2><p>برای جلسه‌ات یک نام انتخاب کن و اتاق آزمایشی بساز.</p>
+<form id="createForm"><div class="field"><label for="roomName">نام جلسه</label><input id="roomName" maxlength="60" placeholder="مثلاً کلاس ریاضی یا جلسه تیم" required></div><button class="btn primary" type="submit">ساخت اتاق</button></form>
+<div class="notice">این نسخه فقط نمونه اولیه رابط کاربری است. اتاق‌ها در همین مرورگر ذخیره می‌شوند و هنوز جلسه واقعی یا لینک دعوت قابل استفاده برای دیگران ایجاد نمی‌شود.</div>
+</article>
+<article class="card"><h2>↗ پیوستن به جلسه</h2><p>کد اتاقی را که میزبان در اختیار تو گذاشته وارد کن.</p>
+<form id="joinForm"><div class="field"><label for="roomCode">کد اتاق</label><input id="roomCode" maxlength="6" minlength="6" placeholder="مثلاً A7K2Q9" autocomplete="off" required></div><button class="btn primary" type="submit">بررسی کد</button></form>
+<div class="notice">در Build 02 کدها صرفاً برای آزمایش محلی هستند. پیوستن مهمان از دستگاه دیگر پس از راه‌اندازی سرور و سامانه جلسات فعال خواهد شد.</div>
+</article>
+<article class="card" style="grid-column:1/-1"><h2>اتاق‌های ایجادشده در این دستگاه</h2><p>فهرست اتاق‌های آزمایشی که با همین مرورگر ساخته‌ای.</p><div class="rooms" id="rooms"><div class="empty">هنوز اتاقی نساخته‌ای. اولین اتاقت را ایجاد کن!</div></div></article>
+</section>
+</main>
+<footer><div class="wrap">Nexora · Connect Beyond Boundaries · Build 02 Preview</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{const $=id=>document.getElementById(id);let rooms=[];try{rooms=JSON.parse(localStorage.getItem("nexora-demo-rooms")||"[]");if(!Array.isArray(rooms))rooms=[]}catch(e){rooms=[]}
+let theme="dark";try{theme=localStorage.getItem("nexora-theme")||"dark"}catch(e){}document.documentElement.dataset.theme=theme;
+$("theme").textContent=theme==="dark"?"☼":"☾";$("theme").onclick=()=>{theme=theme==="dark"?"light":"dark";document.documentElement.dataset.theme=theme;$("theme").textContent=theme==="dark"?"☼":"☾";try{localStorage.setItem("nexora-theme",theme)}catch(e){}};
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),3000)}
+function save(){try{localStorage.setItem("nexora-demo-rooms",JSON.stringify(rooms))}catch(e){toast("ذخیره‌سازی در این مرورگر در دسترس نیست.")}render()}
+function render(){const el=$("rooms");if(!rooms.length){el.innerHTML='<div class="empty">هنوز اتاقی نساخته‌ای. اولین اتاقت را ایجاد کن!</div>';return}el.replaceChildren();rooms.slice().reverse().forEach(room=>{const item=document.createElement("div");item.className="room";const info=document.createElement("div");const name=document.createElement("strong");name.textContent=room.name;const code=document.createElement("small");code.textContent="کد آزمایشی: "+room.code;info.append(name,code);const copy=document.createElement("button");copy.className="btn";copy.textContent="کپی کد";copy.onclick=async()=>{try{await navigator.clipboard.writeText(room.code);toast("کد اتاق کپی شد.")}catch(e){toast("کد اتاق: "+room.code)}};item.append(info,copy);el.append(item)})}
+$("createForm").addEventListener("submit",e=>{e.preventDefault();const name=$("roomName").value.trim();if(!name)return;const chars="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let code="";do{code=Array.from({length:6},()=>chars[Math.floor(Math.random()*chars.length)]).join("")}while(rooms.some(r=>r.code===code));rooms.push({name,code,createdAt:Date.now()});save();$("roomName").value="";toast("اتاق آزمایشی ساخته شد. کد: "+code)});
+$("joinForm").addEventListener("submit",e=>{e.preventDefault();const code=$("roomCode").value.trim().toUpperCase();const room=rooms.find(r=>r.code===code);if(room)toast("اتاق «"+room.name+"» در این مرورگر پیدا شد؛ اتصال زنده هنوز فعال نیست.");else toast("این کد در فهرست محلی این دستگاه پیدا نشد. اتصال بین دستگاه‌ها هنوز فعال نیست.");});
+render();})();
+</script>
+</body></html>
