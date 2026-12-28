@@ -3,7 +3,7 @@
 
 Nexora is a modern online meeting and virtual classroom platform concept for meetings, online education, webinars, conferences, and collaboration.
 
-## Build 01 — Initial Website
+## Build 02 — Dashboard Preview\n\nThis build adds a responsive dashboard prototype at `dashboard.html`. It includes a local demo room creator, a local room-code lookup, a list of rooms saved in the current browser, and a light/dark theme toggle. The landing page now links to the dashboard.\n\n**Important:** room data is stored only in the current browser using local storage. Room codes are not shared across devices, and this build does not provide real-time audio/video, guest access, authentication, or a backend.\n\n## Build 01 — Initial Website
 
 This build contains the first responsive, Persian (RTL) landing page for Nexora.
 
