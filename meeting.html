@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101225">
+<title>جلسه زنده | Nexora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1020;--panel:#171b30;--panel2:#222740;--text:#f7f8ff;--muted:#a9aec7;--line:#ffffff18;--purple:#8768ff;--cyan:#45d7d0}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f5fb;--panel:#fff;--panel2:#eceefa;--text:#17182b;--muted:#666b86;--line:#191b371a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1200px,calc(100% - 28px));margin:auto}.top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center}.topin{display:flex;justify-content:space-between;align-items:center}.brand{font:800 24px Arial;direction:ltr;display:flex;gap:9px;align-items:center;text-decoration:none;color:var(--text)}.mark{display:flex;gap:3px;align-items:center;transform:skew(-12deg)}.mark i{width:7px;border-radius:8px;background:linear-gradient(var(--cyan),var(--purple))}.mark i:nth-child(1){height:17px}.mark i:nth-child(2){height:27px}.mark i:nth-child(3){height:21px}.btn{border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:var(--text);padding:10px 14px;font-weight:600}.primary{background:linear-gradient(110deg,#7657ef,#9a69ff);border:0;color:white}.danger{background:#a83252;color:white;border:0}.muted{color:var(--muted)}.setup{max-width:680px;margin:55px auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}.setup h1{font-size:25px;margin:4px 0 8px}.setup p{color:var(--muted);font-size:13px;line-height:1.9}.field{display:grid;gap:7px;margin:15px 0}.field label{font-size:13px;color:var(--muted)}input{width:100%;padding:12px 13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);outline:none}input:focus{border-color:var(--purple)}.hint{background:var(--panel2);border-radius:11px;padding:12px;font-size:12px;line-height:1.9;color:var(--muted);margin:16px 0}.setup-actions{display:flex;gap:10px;flex-wrap:wrap}.room{display:none;padding:20px 0 35px}.room-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.room-head h1{font-size:20px;margin:0}.status{font-size:12px;color:var(--cyan)}.stage{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;align-content:start}.tile{position:relative;min-height:220px;aspect-ratio:16/10;background:#202641;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;place-items:center}.tile video{width:100%;height:100%;object-fit:cover}.tile .name{position:absolute;bottom:10px;right:10px;background:#090d20c9;color:#fff;padding:5px 10px;border-radius:8px;font-size:12px}.placeholder{color:#c8cbea;font-size:14px}.side{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;height:max-content}.side h2{font-size:15px;margin:0 0 12px}.side p{font-size:12px;line-height:1.9;color:var(--muted)}.toolbar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:16px;margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.tool{min-width:88px}.tool.active{border-color:var(--cyan);color:var(--cyan)}.tool:disabled{opacity:.5;cursor:not-allowed}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,15px);opacity:0;background:var(--text);color:var(--bg);padding:10px 15px;border-radius:10px;transition:.2s;z-index:5;font-size:13px;max-width:92%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.back{color:var(--muted);text-decoration:none;font-size:13px}@media(max-width:800px){.stage{grid-template-columns:1fr}.side{order:2}.setup{margin:28px auto;padding:20px}.tile{min-height:180px}.room-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topin"><a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span>Nexora</a><a class="back" href="dashboard.html">بازگشت به داشبورد ←</a></div></header>
+<main class="wrap">
+<section class="setup" id="setup">
+<span class="status">BUILD 03 · LIVE MEETING</span><h1>ورود به جلسه زنده</h1>
+<p>اطلاعات اتاق را وارد کن. برای اتصال واقعی، پروژه LiveKit باید توسط مالک حساب یا با کمک سرپرست خانواده پیکربندی شده باشد.</p>
+<div class="field"><label for="displayName">نام نمایشی</label><input id="displayName" maxlength="32" placeholder="مثلاً مهدی"></div>
+<div class="field"><label for="roomName">کد یا نام اتاق</label><input id="roomName" maxlength="64" placeholder="کد شش‌رقمی اتاق"></div>
+<div class="field"><label for="tokenServerId">شناسه Development Token Server</label><input id="tokenServerId" autocomplete="off" placeholder="شناسه‌ای که LiveKit ارائه می‌کند"></div>
+<div class="hint"><b>نکته امنیتی:</b> این صفحه در مرحله آزمایشی از توکن‌ساز توسعه LiveKit استفاده می‌کند. این روش فقط برای تست است و برای انتشار عمومی امن نیست. کلید API یا رمز محرمانه را هرگز در این صفحه یا مخزن GitHub وارد نکن.</div>
+<div class="setup-actions"><button class="btn primary" id="joinBtn">اتصال به جلسه</button><button class="btn" id="themeBtn">تغییر پوسته</button></div>
+<p id="setupStatus" role="status"></p>
+</section>
+<section class="room" id="roomView">
+<div class="room-head"><div><h1 id="roomTitle">جلسه Nexora</h1><span class="status" id="connectionStatus">در حال اتصال…</span></div><span class="muted" id="participantCount">۰ شرکت‌کننده</span></div>
+<div class="stage"><div class="video-grid" id="videoGrid"><div class="tile" id="emptyTile"><span class="placeholder">پس از ورود، تصویر شرکت‌کنندگان اینجا نمایش داده می‌شود.</span></div></div>
+<aside class="side"><h2>اطلاعات جلسه</h2><p>برای فعال کردن میکروفون، دوربین یا اشتراک صفحه از دکمه‌های پایین استفاده کن. مرورگر برای دسترسی به دستگاه‌ها اجازه می‌خواهد.</p><p id="mediaStatus">میکروفون و دوربین خاموش هستند.</p><button class="btn" id="copyRoomBtn">کپی کد اتاق</button></aside></div>
+<div class="toolbar">
+<button class="btn tool" id="micBtn" disabled>🎙 میکروفون</button>
+<button class="btn tool" id="cameraBtn" disabled>📷 دوربین</button>
+<button class="btn tool" id="screenBtn" disabled>▣ اشتراک صفحه</button>
+<button class="btn danger tool" id="leaveBtn" disabled>ترک جلسه</button>
+</div>
+</section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module">
+import { Room, RoomEvent, Track, TokenSource } from "https://esm.sh/livekit-client@2.21.0";
+const $=id=>document.getElementById(id);
+let liveRoom=null, micOn=false, cameraOn=false, screenOn=false, activeRoomName="";
+const toast=message=>{const el=$("toast");el.textContent=message;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2800)};
+const faNumber=n=>new Intl.NumberFormat("fa-IR").format(n);
+try{$("tokenServerId").value=localStorage.getItem("nexora-livekit-token-server")||"";$("displayName").value=localStorage.getItem("nexora-display-name")||"";document.documentElement.dataset.theme=localStorage.getItem("nexora-theme")||"dark"}catch{}
+$("themeBtn").onclick=$("themeBtn").onclick||null;
+$("themeBtn").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="light"?"dark":"light";document.documentElement.dataset.theme=next;try{localStorage.setItem("nexora-theme",next)}catch{}});
+function setStatus(text){$("connectionStatus").textContent=text}
+function addTrack(track,participant,isLocal=false){
+  if(track.kind==="audio"){const audio=track.attach();audio.autoplay=true;audio.style.display="none";document.body.append(audio);return}
+  const tile=document.createElement("div");tile.className="tile";tile.dataset.trackSid=track.sid||"";
+  const video=track.attach();video.autoplay=true;video.playsInline=true;tile.append(video);
+  const label=document.createElement("span");label.className="name";label.textContent=(isLocal?($("displayName").value.trim()||"شما"):participant.identity)+(isLocal?" · شما":"");tile.append(label);
+  $("emptyTile")?.remove();$("videoGrid").append(tile);
+}
+function removeTrack(track){track.detach().forEach(el=>el.remove());document.querySelectorAll(".tile").forEach(tile=>{if(tile.dataset.trackSid===track.sid)tile.remove()});if(!$("videoGrid").children.length){const empty=document.createElement("div");empty.className="tile";empty.id="emptyTile";empty.innerHTML='<span class="placeholder">منتظر تصویر شرکت‌کنندگان…</span>';$("videoGrid").append(empty)}}
+function updateParticipants(){if(!liveRoom)return;$("participantCount").textContent=faNumber(liveRoom.numParticipants+1)+" شرکت‌کننده"}
+async function join(){
+ const display=$("displayName").value.trim()||"مهمان";
+ const roomName=$("roomName").value.trim();
+ const tokenId=$("tokenServerId").value.trim();
+ if(!roomName||!tokenId){$("setupStatus").textContent="کد اتاق و شناسه توکن‌ساز را وارد کن.";return}
+ $("joinBtn").disabled=true;$("setupStatus").textContent="در حال دریافت مجوز اتصال…";
+ try{
+  try{localStorage.setItem("nexora-livekit-token-server",tokenId);localStorage.setItem("nexora-display-name",display)}catch{}
+  const tokenSource=TokenSource.developmentTokenServer(tokenId);
+  const credentials=await tokenSource.fetch({roomName});
+  liveRoom=new Room({adaptiveStream:true,dynacast:true});
+  activeRoomName=roomName;
+  liveRoom.on(RoomEvent.TrackSubscribed,(track,publication,participant)=>addTrack(track,participant,false));
+  liveRoom.on(RoomEvent.TrackUnsubscribed,(track)=>removeTrack(track));
+  liveRoom.on(RoomEvent.ParticipantConnected,updateParticipants);
+  liveRoom.on(RoomEvent.ParticipantDisconnected,updateParticipants);
+  liveRoom.on(RoomEvent.Disconnected,()=>{setStatus("اتصال قطع شد");toast("ارتباط با جلسه قطع شد.")});
+  liveRoom.on(RoomEvent.LocalTrackPublished,(publication)=>{if(publication.track)addTrack(publication.track,liveRoom.localParticipant,true)});
+  await liveRoom.connect(credentials.serverUrl,credentials.participantToken);
+  $("setup").classList.add("hidden");$("roomView").style.display="block";$("roomTitle").textContent="جلسه: "+roomName;
+  setStatus("متصل به جلسه");["micBtn","cameraBtn","screenBtn","leaveBtn"].forEach(id=>$(id).disabled=false);updateParticipants();
+  liveRoom.remoteParticipants.forEach(participant=>participant.trackPublications.forEach(pub=>{if(pub.track&&pub.isSubscribed)addTrack(pub.track,participant,false)}));
+ }catch(error){console.error(error);$("setupStatus").textContent="اتصال برقرار نشد. شناسه توکن‌ساز، کد اتاق و وضعیت پروژه را بررسی کن.";toast("اتصال ناموفق بود. دوباره بررسی کن.")}finally{$("joinBtn").disabled=false}
+}
+$("joinBtn").addEventListener("click",join);
+$("micBtn").addEventListener("click",async()=>{if(!liveRoom)return;try{micOn=!micOn;await liveRoom.localParticipant.setMicrophoneEnabled(micOn);$("micBtn").classList.toggle("active",micOn);$("micBtn").textContent=micOn?"🎙 خاموش کردن میکروفون":"🎙 روشن کردن میکروفون";$("mediaStatus").textContent=micOn?"میکروفون روشن است.":"میکروفون خاموش است."}catch{micOn=false;toast("دسترسی به میکروفون ممکن نشد.")}});
+$("cameraBtn").addEventListener("click",async()=>{if(!liveRoom)return;try{cameraOn=!cameraOn;await liveRoom.localParticipant.setCameraEnabled(cameraOn);$("cameraBtn").classList.toggle("active",cameraOn);$("cameraBtn").textContent=cameraOn?"📷 خاموش کردن دوربین":"📷 روشن کردن دوربین"}catch{cameraOn=false;toast("دسترسی به دوربین ممکن نشد.")}});
+$("screenBtn").addEventListener("click",async()=>{if(!liveRoom)return;try{screenOn=!screenOn;await liveRoom.localParticipant.setScreenShareEnabled(screenOn);$("screenBtn").classList.toggle("active",screenOn);$("screenBtn").textContent=screenOn?"▣ توقف اشتراک صفحه":"▣ اشتراک صفحه"}catch{screenOn=false;toast("اشتراک صفحه در این مرورگر در دسترس نیست.")}});
+$("leaveBtn").addEventListener("click",async()=>{if(liveRoom){await liveRoom.disconnect();liveRoom=null}document.querySelectorAll("audio").forEach(el=>el.remove());$("videoGrid").replaceChildren();$("roomView").style.display="none";$("setup").classList.remove("hidden");$("setupStatus").textContent="از جلسه خارج شدی.";micOn=false;cameraOn=false;screenOn=false});
+$("copyRoomBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(activeRoomName);toast("کد اتاق کپی شد.")}catch{toast("کد اتاق: "+activeRoomName)}});
+</script>
+</body></html>
